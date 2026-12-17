@@ -1,0 +1,41 @@
+dep_hour,conditions,flights,late_pct
+0,Clear,1190,19.1
+0,Low cloud or fog,96,27.1
+5,Clear,2730,4.0
+5,Low cloud or fog,581,6.2
+6,Clear,5086,6.6
+6,Low cloud or fog,1267,6.7
+7,Clear,6525,7.3
+7,Low cloud or fog,1637,8.1
+8,Clear,9576,9.9
+8,Low cloud or fog,2167,9.4
+9,Clear,7079,16.4
+9,Low cloud or fog,1548,17.9
+10,Clear,9480,23.0
+10,Low cloud or fog,1161,30.9
+11,Clear,7468,26.2
+11,Low cloud or fog,586,27.6
+12,Clear,7156,27.7
+12,Low cloud or fog,191,34.6
+13,Clear,11431,26.6
+13,Low cloud or fog,152,44.1
+14,Clear,6470,29.2
+14,Low cloud or fog,36,44.4
+15,Clear,4485,32.7
+15,Low cloud or fog,14,28.6
+16,Clear,14883,24.5
+16,Low cloud or fog,67,37.3
+17,Clear,3408,26.4
+17,Low cloud or fog,30,43.3
+18,Clear,8697,21.6
+18,Low cloud or fog,95,46.3
+19,Clear,5792,22.2
+19,Low cloud or fog,84,31.0
+20,Clear,4695,26.9
+20,Low cloud or fog,156,41.0
+21,Clear,8412,22.5
+21,Low cloud or fog,280,31.4
+22,Clear,7602,25.5
+22,Low cloud or fog,347,42.7
+23,Clear,6207,23.9
+23,Low cloud or fog,423,30.5

@@ -1,0 +1,33 @@
+dest_city,foggy_flights,late_pct_fog,late_pct_clear_same_hours,extra_late_points
+"Nashville, TN",107.0,31.8,19.5,12.3
+"Reno, NV",106.0,27.4,16.8,10.6
+"Santa Ana, CA",313.0,22.4,13.2,9.2
+"Charlotte, NC",165.0,20.0,13.6,6.4
+"Newark, NJ",347.0,27.4,21.2,6.1
+"Burbank, CA",170.0,19.4,14.3,5.2
+"Los Angeles, CA",807.0,19.0,13.9,5.1
+"Portland, OR",206.0,17.5,12.5,5.0
+"Palm Springs, CA",121.0,16.5,12.1,4.4
+"Detroit, MI",150.0,18.7,14.4,4.3
+"Washington, DC",329.0,18.2,14.0,4.3
+"San Diego, CA",489.0,20.7,16.4,4.3
+"Chicago, IL",508.0,17.1,13.5,3.6
+"Atlanta, GA",282.0,18.8,15.5,3.3
+"Houston, TX",282.0,14.2,11.1,3.1
+"Las Vegas, NV",439.0,16.9,14.0,2.8
+"Honolulu, HI",173.0,19.1,16.4,2.7
+"Seattle, WA",486.0,16.7,14.5,2.1
+"New York, NY",565.0,15.2,13.4,1.8
+"Miami, FL",165.0,13.3,11.7,1.6
+"Dallas/Fort Worth, TX",339.0,21.2,19.9,1.3
+"Denver, CO",441.0,14.1,13.0,1.1
+"Salt Lake City, UT",223.0,16.6,15.8,0.8
+"Austin, TX",209.0,15.8,15.0,0.8
+"Lihue, HI",100.0,6.0,5.5,0.5
+"Orlando, FL",157.0,8.3,8.2,0.1
+"Phoenix, AZ",340.0,13.5,13.7,-0.1
+"Philadelphia, PA",210.0,13.8,14.2,-0.4
+"Minneapolis, MN",165.0,10.9,11.7,-0.8
+"Kahului, HI",149.0,10.7,11.7,-1.0
+"Boston, MA",433.0,15.5,17.4,-2.0
+"Kona, HI",106.0,6.6,12.4,-5.8

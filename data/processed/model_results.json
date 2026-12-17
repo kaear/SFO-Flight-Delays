@@ -1,0 +1,30 @@
+{
+  "chosen": "Gradient boosting",
+  "test_start": "2026-03-31",
+  "test_end": "2026-06-30",
+  "test_flights": 39003,
+  "test_late_pct": 31.54116350024357,
+  "results": [
+    {
+      "model": "Baseline (average late rate)",
+      "validation_avg_precision": 0.18497610513739546,
+      "roc_auc": 0.5,
+      "avg_precision": 0.3154116350024357,
+      "brier": 0.23134312828066322
+    },
+    {
+      "model": "Logistic regression",
+      "validation_avg_precision": 0.33682750471893763,
+      "roc_auc": 0.6924106048489396,
+      "avg_precision": 0.5019932567613079,
+      "brier": 0.2098023592390563
+    },
+    {
+      "model": "Gradient boosting",
+      "validation_avg_precision": 0.35852133938939335,
+      "roc_auc": 0.6948726256166127,
+      "avg_precision": 0.4981725406409417,
+      "brier": 0.20871295129693385
+    }
+  ]
+}

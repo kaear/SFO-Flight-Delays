@@ -1,0 +1,5 @@
+conditions,scheduled_flights,cancelled_pct,late_pct,median_late_minutes
+Clear,139614,0.9,21.7,42.0
+Low cloud or fog,11023,0.9,18.1,46.0
+Marginal,33653,0.8,23.2,43.0
+Unknown,73,1.4,27.8,48.0
